@@ -1,1 +1,12 @@
 /* You can add global styles to this file, and also import other style files */
+
+:root{
+    --fundo-pagina: #EEF4F8;
+    --fundo-form: #004990;
+    --borda-form: #D5DEE6;
+    --botao1: #2E7D32;
+    --botao2: #C62828;
+    --botao1-hover: #1B5E20;
+    --botao2-hover: #8E0000;
+    --texto-cinza: #333333;
+}
