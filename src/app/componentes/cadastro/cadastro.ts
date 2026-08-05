@@ -9,12 +9,27 @@ import { PessoaService } from '../../services/pessoa-service';
   styleUrl: './cadastro.css',
 })
 export class Cadastro {
-nome: string = '';
-email: string = '';
-cpf: number = 0.0;
-bday: string = '';
-uf: string = '';
-municipio: string = '';
+nome = ''
+email = ''
+cpf= 0.0
+bday= ''
+uf = ''
+municipio  = ''
+
+constructor(private pessoaService: PessoaService){}
+
+save(){
+  this.pessoaService.addPessoa({
+    id: 1
+    nome: this.nome,
+    email: this.email,
+    cpf: this.cpf
+    bday: this.bday
+    uf: this.bday
+    municipio: this.municipio
+  })
+}
+
 
 /* listaPessoas: Pessoa[] = []
 

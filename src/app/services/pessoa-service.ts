@@ -9,15 +9,6 @@ export class PessoaService {
     private pessoas : Pessoa[] = []
 
   addPessoa(pessoa: Pessoa){
-    const pessoa = new Pessoa();
-    pessoa.idPessoa = this.listaPessoas.length + 1;
-    pessoa.nome = nome;
-    pessoa.email = email;
-    pessoa.cpf = cpf;
-    pessoa.bday = bday;
-    pessoa.uf = uf;
-    pessoa.municipio = municipio;
-
     this.pessoas.push(pessoa);
   }
 
