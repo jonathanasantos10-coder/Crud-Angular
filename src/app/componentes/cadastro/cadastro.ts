@@ -1,14 +1,14 @@
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-
+import { PessoaService } from '../../services/pessoa-service';
 
 @Component({
-  selector: 'app-crud',
-  imports: [FormsModule],
-  templateUrl: './crud.html',
-  styleUrl: './crud.css',
+  selector: 'app-cadastro',
+  imports: [FormsModule, Pessoa],
+  templateUrl: './cadastro.html',
+  styleUrl: './cadastro.css',
 })
-export class Crud {
+export class Cadastro {
 nome: string = '';
 email: string = '';
 cpf: number = 0.0;
@@ -16,7 +16,7 @@ bday: string = '';
 uf: string = '';
 municipio: string = '';
 
-listaPessoas: Pessoa[] = []
+/* listaPessoas: Pessoa[] = []
 
 addPessoa(){
   let pessoa = new Pessoa()
@@ -62,13 +62,4 @@ limpaForm(){
 
 
 }
-
-class Pessoa{
-  idPessoa: number = 0;
-  nome: string = '';       
-  email: string = '';
-  cpf: number = 0;
-  bday: string = '';
-  uf: string = '';
-  municipio: string = '';
-}
+*/

@@ -1,10 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { Crud } from './crud/crud';
+import { Cadastro } from './componentes/cadastro/cadastro';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Crud],
+  imports: [RouterOutlet, Cadastro],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
