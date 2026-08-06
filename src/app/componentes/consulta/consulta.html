@@ -1,3 +1,15 @@
-<p>consulta works!</p>
+<div id="div-lista">
+  <h1> Lista Pessoa </h1>
 
-<div></div>
+  <div id="div-lista-pessoas">
+    @for(elem of listar(); track elem.idPessoa ){
+    <div class="div-item-pessoa">
+      <span class="item-pessoa">
+        {{ elem.idPessoa }}. {{ elem.nome }} - {{ elem.email }} - {{ elem.cpf }} - {{ elem.bday }} - {{ elem.uf }} - {{
+        elem.municipio }} </span>
+    </div>
+    }@empty{
+    <div class="div-item-pessoa">
+      NENHUM REGISTRO NA LISTA
+    </div>
+  }
