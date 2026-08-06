@@ -1,17 +1,16 @@
 import { Routes } from '@angular/router';
 import { Cadastro } from './componentes/cadastro/cadastro';
 import { Consulta } from './componentes/consulta/consulta';
-import { Home } from './componentes/home/home';
 
 export const routes: Routes = [
     {
         path: '',
-        redirectTo: 'home',
+        redirectTo: 'cadastro',
         pathMatch: 'full'
     },
     {
         path: 'home',
-        component: Home
+        component: Cadastro
     },
     {
         path: 'consulta',

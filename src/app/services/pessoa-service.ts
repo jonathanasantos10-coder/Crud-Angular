@@ -6,14 +6,19 @@ import { Pessoa } from '../models/pessoa';
 })
 export class PessoaService {
 
-    private pessoas : Pessoa[] = []
+  private pessoas: Pessoa[] = []
 
-  addPessoa(pessoa: Pessoa){
+  addPessoa(pessoa: Pessoa) {
     this.pessoas.push(pessoa);
   }
 
-    listar(){
-        return this.pessoas
-    }
-    
+  gerarId(){
+    return this.pessoas.length
   }
+
+
+  listar() {
+    return this.pessoas
+  }
+
+}

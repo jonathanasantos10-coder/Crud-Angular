@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
 import { PessoaService } from '../../services/pessoa-service';
-import { Pessoa } from '../../models/pessoa';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-consulta',
-  imports: [],
+  imports: [RouterLink],
   templateUrl: './consulta.html',
   styleUrl: './consulta.css',
 })
