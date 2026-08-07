@@ -1,70 +1,92 @@
-
-
-
-  #div-item {
-    width: 100%;
-    height: 40px;
-    margin: 20px auto;
-    background-color: var(--fundo-pagina);
-    margin-right: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--branca);
-    font-weight: bold;
-    border-radius: 8px;
-    box-shadow: 0px 0px 10px var(--borda-form);
-  }
-
-  
-body{
-    background-color: var(--fundo-pagina);
+body {
+  background-color: var(--fundo-pagina);
 }
+
 #div-lista {
-    width: 500px;
-    min-height: 600px;
-    margin-top: 20px auto;
-    padding: 20px;
-    margin: 50px auto;
-    border: solid var(--borda-form);
-    border-radius: 15px;
-    background-color: var(--fundo-form);
-  }
-  
-  h2 {
-    text-align: center;
-    padding: 20px 0px;
-    letter-spacing: 5px;
-    color: var(--fundo-form);
-    text-transform: uppercase;
-  }
-  
-  #div-btns {
-    margin: 20px 0px;
-    width: 100%;
-    height: 80px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  
-  button {
-    width: 150px;
-    height: 35px;
-    margin-left: 15px;
-    border: none;
-    text-transform: uppercase;
-    font-size: 0.8em;
-    box-shadow: 0px 0px 10px var(--fundo-pagina);
-    cursor: pointer;
-  }
-  
-  #btnNav {
-    background-color: var(--botao2);
-    cursor: pointer;
-    border-radius: 8px;
-  }
-  
-  
- 
-  
+  width: 500px;
+  min-height: 600px;
+  padding: 20px;
+  margin: 50px auto;
+  border: solid var(--borda-form);
+  border-radius: 15px;
+  background-color: var(--fundo-form);
+}
+
+h2 {
+  text-align: center;
+  padding: 20px 0px;
+  letter-spacing: 5px;
+  color: var(--fundo-form);
+  text-transform: uppercase;
+}
+
+#div-item {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px;
+  background-color: var(--fundo-pagina);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--branca);
+  font-weight: bold;
+  border-radius: 8px;
+  box-shadow: 0px 0px 10px var(--borda-form);
+}
+
+#span-item {
+  font-size: 0.85em;
+  font-weight: normal;
+}
+
+#span-btns {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  border: none;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+
+.btnEdit, .btnDelete {
+  width: auto;
+  height: 30px;
+  padding: 0 12px;
+  border-radius: 6px;
+  font-size: 0.7em;
+  font-weight: bold;
+  color: var(--branca);
+  box-shadow: 0px 0px 6px var(--fundo-pagina);
+}
+
+.btnEdit {
+  background-color: var(--botao2);
+}
+
+.btnDelete {
+  background-color: #e74c3c;
+}
+
+#div-btns {
+  margin: 20px 0px;
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#btnNav {
+  width: 150px;
+  height: 35px;
+  background-color: var(--botao2);
+  color: var(--branca);
+  border-radius: 8px;
+  font-size: 0.8em;
+  box-shadow: 0px 0px 10px var(--fundo-pagina);
+}

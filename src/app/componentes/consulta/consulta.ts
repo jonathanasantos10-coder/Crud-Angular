@@ -1,6 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { Router, RouterLink } from '@angular/router';
 import { PessoaService } from '../../services/pessoa-service';
-import { RouterLink } from '@angular/router';
+import { Pessoa } from '../../models/pessoa';
 
 @Component({
   selector: 'app-consulta',
@@ -9,11 +10,20 @@ import { RouterLink } from '@angular/router';
   styleUrl: './consulta.css',
 })
 export class Consulta {
+  private pessoaService = inject(PessoaService);
+  private router = inject(Router);
 
-  constructor(private pessoaService: PessoaService){}
-
-  listar(){
-    return this.pessoaService.listar()
+  listar() {
+    return this.pessoaService.listar();
   }
-}
 
+  editar(pessoa: Pessoa) {
+    this.router.navigate(['/cadastro', pessoa.idPessoa]);
+  }
+
+  excluir(pessoa: Pessoa) {
+    this.pessoaService.excluir(pessoa.idPessoa!);
+  }
+
+
+}

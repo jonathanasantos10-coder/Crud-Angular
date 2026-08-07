@@ -21,11 +21,14 @@
   <div id="div-lista">
     @for (elem of listar(); track elem.idPessoa) {
     <div id="div-item">
+      <span id="span-item"> 
       {{ elem.idPessoa }} - {{ elem.nome }} - {{ elem.email }} - {{ elem.cpf }} - {{ elem.bday }} - {{ elem.uf }} - {{
       elem.municipio }}
-    <!--  <span id="div-btns">
-        <button id="btnEdit" href="#" routerLink="cadastro" (click)="editar()"> </button>
-      </span> <!-->
+      </span>
+      <span id="span-btns">
+        <button type="button" class="btnEdit" (click)="editar(elem)">Editar</button>
+        <button type="button" class="btnDelete" (click)="excluir(elem)">Excluir</button>
+      </span>
     </div>
     }@empty{
     <div id="div-item">

@@ -20,4 +20,8 @@ export const routes: Routes = [
         path: 'cadastro',
         component: Cadastro
     },
+    {
+        path: 'cadastro/:id',
+        component: Cadastro
+    }
 ];

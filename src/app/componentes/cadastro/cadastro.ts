@@ -1,7 +1,8 @@
-import { Component } from '@angular/core';
+import { Component, OnInit, inject } from '@angular/core';
 import { FormsModule } from '@angular/forms';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { PessoaService } from '../../services/pessoa-service';
-import { RouterLink } from '@angular/router';
+import { Pessoa } from '../../models/pessoa';
 
 @Component({
   selector: 'app-cadastro',
@@ -9,39 +10,26 @@ import { RouterLink } from '@angular/router';
   templateUrl: './cadastro.html',
   styleUrl: './cadastro.css',
 })
-export class Cadastro {
-  nome = ''
-  email = ''
-  cpf = 0.0
-  bday = ''
-  uf = ''
-  municipio = ''
+export class Cadastro implements OnInit {
+  private pessoaService = inject(PessoaService);
+  private route = inject(ActivatedRoute);
+  private router = inject(Router);
 
-  constructor(private pessoaService: PessoaService) { }
+  pessoa: Pessoa = {};
 
-  save() {
-
-    console.log(this.nome, this.email, this.cpf, this.bday) // definivamente está cadastrando e está mandando pro storage, mas n printa
-
-    this.pessoaService.addPessoa({
-      idPessoa: this.pessoaService.gerarId() + 1,
-      nome: this.nome,
-      email: this.email,
-      cpf: this.cpf,
-      bday: this.bday,
-      uf: this.uf,
-      municipio: this.municipio
-    })
-
-    this.nome = ''
-    this.email = ''
-    this.cpf = 0.0
-    this.bday = ''
-    this.uf = ''
-    this.municipio = ''
-
-
+  ngOnInit() {
+    const id = Number(this.route.snapshot.paramMap.get('id'));
+    if (id) {
+      this.pessoa = { ...this.pessoaService.getPorId(id) };
+    }
   }
 
+  save() {
+    this.pessoaService.salvar(this.pessoa);
+    this.limpar();
+  }
 
+  limpar() {
+    this.pessoa = {};
+  }
 }
